@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Himasha Edirisinghe | Computer Science Student</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=JetBrains+Mono:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div id="particles-bg"></div>
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <nav class="navbar">
+        <div class="logo">
+            <span class="logo-text">Data<span class="gradient-text">Scientist@ SLTC</span></span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#experience" class="nav-link">Experience</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+            <div class="line"></div>
+            <div class="line"></div>
+            <div class="line"></div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero section-padding">
+            <div class="hero-content">
+                <p class="greeting reveal-up">Greetings, I am</p>
+                <h1 class="title reveal-up delay-1">Himasha <br><span class="gradient-text">Edirisinghe</span></h1>
+                <p class="subtitle reveal-up delay-2">Computer Science Student <span class="divider">•</span> Data
+                    Science & Software Engineering</p>
+                <div class="cta-group reveal-up delay-3">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+                </div>
+            </div>
+            <div class="hero-image-container reveal-scale delay-2">
+                <div class="profile-wrapper">
+                    <!-- Profile image fallback to placeholder if not exists -->
+                    <img src="profile.png" alt="Himasha Edirisinghe" class="profile-image"
+                        onerror="this.src='https://ui-avatars.com/api/?name=Himasha+Edirisinghe&size=500&background=10b981&color=fff'">
+                    <div class="glow-overlay"></div>
+                </div>
+                <div class="abstract-shape shape-1"></div>
+                <div class="abstract-shape shape-2"></div>
+            </div>
+        </section>
+
+        <!-- About & Education Section -->
+        <section id="about" class="about section-padding">
+            <div class="section-header reveal-up">
+                <h2 class="section-title"><span class="gradient-text">Profile</span> & Education</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-text glass-panel flex-col reveal-up">
+                    <div class="about-profile">
+                        <img src="profile.png" alt="Himasha Edirisinghe" class="about-img"
+                            onerror="this.src='https://ui-avatars.com/api/?name=Himasha+Edirisinghe&size=150&background=10b981&color=fff'">
+                    </div>
+                    <h3>About Me</h3>
+                    <p>Enthusiastic and results-driven IT graduate with a strong foundation in Data Science, Software
+                        Engineering, and Information Technology. Currently pursuing a BSc (Hons) in Data Science and a
+                        Level 5 Pearson BTEC HND in Computing, with practical knowledge gained through academic projects
+                        and diploma coursework.</p>
+                    <p>Skilled in problem-solving, software development, and analytical thinking, with a keen interest
+                        in applying technical skills to real-world IT challenges. Eager to contribute to a dynamic team
+                        and grow.</p>
+                </div>
+                <div class="timeline glass-panel reveal-up delay-1">
+                    <h3>Education</h3>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h4>Bachelor of Data Science</h4>
+                            <span class="timeline-date">2024 - 2028</span>
+                            <p>School of Science | SLTC Research University</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h4>Pearson BTEC HND in Computing</h4>
+                            <span class="timeline-date">2024 - 2026</span>
+                            <p>ESOFT Metro Campus</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h4>Diploma in Information Technology</h4>
+                            <span class="timeline-date">2022</span>
+                            <p>ESOFT Metro Campus</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h4>G.C.E. Advanced Level</h4>
+                            <span class="timeline-date">2020</span>
+                            <p>Combined Mathematics Stream | St Joseph's Balika Maha Vidyalaya, Kegalle</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section-padding">
+            <div class="section-header reveal-up">
+                <h2 class="section-title">Technical <span class="gradient-text">Arsenal</span></h2>
+                <p class="section-subtitle">A comprehensive toolkit spanning across various domains.</p>
+            </div>
+
+            <div class="skills-grid">
+                <div class="skill-category glass-panel reveal-up">
+                    <div class="card-icon"><i class="fa-solid fa-code"></i></div>
+                    <h3>Core Technologies</h3>
+                    <ul class="skill-tags">
+                        <li>Python</li>
+                        <li>Java</li>
+                        <li>C++</li>
+                        <li>Web Development</li>
+                        <li>SQL & MySQL</li>
+                    </ul>
+                </div>
+
+                <div class="skill-category glass-panel reveal-up delay-1">
+                    <div class="card-icon"><i class="fa-solid fa-brain"></i></div>
+                    <h3>Data Science & AI</h3>
+                    <ul class="skill-tags">
+                        <li>Machine Learning</li>
+                        <li>Linear Regression</li>
+                        <li>Data Structures</li>
+                        <li>Algorithms</li>
+                    </ul>
+                </div>
+
+                <div class="skill-category glass-panel reveal-up delay-2">
+                    <div class="card-icon"><i class="fa-solid fa-people-group"></i></div>
+                    <h3>Interpersonal Skills</h3>
+                    <ul class="skill-tags">
+                        <li>Leadership</li>
+                        <li>Teamwork</li>
+                        <li>Time Management</li>
+                        <li>Critical Thinking</li>
+                        <li>Communication</li>
+                    </ul>
+                </div>
+
+                <div class="skill-category glass-panel reveal-up delay-3">
+                    <div class="card-icon"><i class="fa-solid fa-language"></i></div>
+                    <h3>Languages</h3>
+                    <ul class="skill-tags">
+                        <li>English (Fluent)</li>
+                        <li>Sinhala (Fluent)</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section-padding">
+            <div class="section-header reveal-up">
+                <h2 class="section-title">Academic <span class="gradient-text">Projects</span></h2>
+            </div>
+
+            <div class="projects-grid">
+                <div class="project-card reveal-up">
+                    <div class="project-info glass-panel">
+                        <h3>Real-Time Chatroom Application</h3>
+                        <p class="tech-stack">Python • asyncio • WebSockets</p>
+                        <p>Developed a high-performance synchronous chat application enabling multiple users to
+                            communicate in real-time efficiently with socket programming.</p>
+                    </div>
+                </div>
+
+                <div class="project-card reveal-up delay-1">
+                    <div class="project-info glass-panel">
+                        <h3>Mini Library Management System</h3>
+                        <p class="tech-stack">Data Structures • Java/C</p>
+                        <p>Designed a robust system applying core data structures to efficiently manage books, members,
+                            and transactions in a library setting.</p>
+                    </div>
+                </div>
+
+                <div class="project-card reveal-up">
+                    <div class="project-info glass-panel">
+                        <h3>Fashion Item Selling Website</h3>
+                        <p class="tech-stack">UI/UX • Project Management</p>
+                        <p>Directed the UX/UI lifecycle for an e-commerce platform specializing in fashion, ensuring
+                            optimal user flow and aesthetic engagement.</p>
+                    </div>
+                </div>
+
+                <div class="project-card reveal-up delay-1">
+                    <div class="project-info glass-panel">
+                        <h3>Interactive Portfolio Website</h3>
+                        <p class="tech-stack">HTML • CSS • JavaScript</p>
+                        <p>Built a performant, animated, and responsive personal portfolio showcasing projects, skills,
+                            and academic achievements.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience & Achievements -->
+        <section id="experience" class="achievements section-padding">
+            <div class="section-header reveal-up">
+                <h2 class="section-title">Leadership & <span class="gradient-text">Activities</span></h2>
+            </div>
+            <div class="two-col-grid">
+                <div class="glass-panel activity-card reveal-up">
+                    <div class="card-icon"><i class="fa-solid fa-star"></i></div>
+                    <h3>Leadership & Volunteering</h3>
+                    <ul class="list-styled">
+                        <li><strong>Head of Volunteer Engagement</strong>, IEEE Industrial Electronics Society Student
+                            Branch Chapter</li>
+                        <li><strong>Secretary Team Member</strong>, MASTER DESIGNER v3.0</li>
+                        <li><strong>Promotion Team Member</strong>, Git Genius 2024, SLTC</li>
+                        <li><strong>Promotion Team Member</strong>, Codemania V5.0</li>
+                        <li><strong>Industrial Outreach Team Member</strong>, Codemania V6.0</li>
+                    </ul>
+                </div>
+
+                <div class="glass-panel activity-card reveal-up delay-1">
+                    <div class="card-icon"><i class="fa-solid fa-trophy"></i></div>
+                    <h3>Extra-Curricular Achievements</h3>
+                    <ul class="list-styled">
+                        <li>All-Island School Music and Drama Competition - <strong>1st Place</strong> (Kegalle &
+                            Sabaragamuwa), <strong>2nd Place</strong> All-Island.</li>
+                        <li>School Music Band Member & Team Member (2008-2017) with Gold Black Star Insignia.</li>
+                        <li>Ministry of Buddha Education Prose Writing Competition - <strong>3rd Place</strong>.</li>
+                        <li>Successfully completed the "Dream Achievement" Leadership Training Program (2022).</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- References Section -->
+        <section id="references" class="references section-padding">
+            <div class="section-header reveal-up">
+                <h2 class="section-title">Professional <span class="gradient-text">References</span></h2>
+            </div>
+            <div class="about-grid">
+                <div class="glass-panel activity-card flex-col reveal-up">
+                    <h3>Raini Ranathunga</h3>
+                    <p class="tech-stack">DevOps Engineer</p>
+                    <p>Satsaco Group<br>19 Loyang Way, #08-20A Changi Logistics Centre, Singapore</p>
+                    <p><strong>Contact:</strong> 508724 0065 / 81505526</p>
+                </div>
+                <div class="glass-panel activity-card flex-col reveal-up delay-1">
+                    <h3>Charini Karunarathne</h3>
+                    <p class="tech-stack">Assistant Director of Education (IT)</p>
+                    <p>Kegalle Zonal Education Office<br>Kegalle, Sri Lanka</p>
+                    <p><strong>Contact:</strong> 0094 71 815 1459</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section-padding">
+            <div class="contact-container glass-panel reveal-scale">
+                <div class="contact-info">
+                    <h2>Ready to <span class="gradient-text">Collaborate?</span></h2>
+                    <p>Passionate about using technology for social impact and inclusive digital growth. Let's connect!
+                    </p>
+
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fa-solid fa-envelope"></i> roshanihimasha21949@gmail.com
+                        </div>
+                        <div class="contact-item">
+                            <i class="fa-solid fa-phone"></i> +94 78 968 0962
+                        </div>
+                        <div class="contact-item">
+                            <i class="fa-solid fa-location-dot"></i> E/10, Udumagama, Hettimulla, Kegalle, Sri Lanka
+                        </div>
+                    </div>
+
+                    <div class="social-links mt-4">
+                        <a href="https://linkedin.com/in/roshani-himasha" target="_blank" class="social-icon"><i
+                                class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#" class="social-icon"><i class="fa-brands fa-github"></i></a>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="input-group">
+                        <input type="text" id="name" required placeholder=" ">
+                        <label for="name">Name</label>
+                    </div>
+                    <div class="input-group">
+                        <input type="email" id="email" required placeholder=" ">
+                        <label for="email">Email</label>
+                    </div>
+                    <div class="input-group">
+                        <textarea id="message" rows="4" required placeholder=" "></textarea>
+                        <label for="message">Message</label>
+                    </div>
+                    <button type="button" class="btn btn-primary btn-block">Send Message <i
+                            class="fa-solid fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Himasha Edirisinghe. Designed for the Future.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
